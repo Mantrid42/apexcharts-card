@@ -22,4 +22,4 @@ A layout changes the look of the chart. You can still change anything with `apex
 
     ![minimal](../images/minimal.png)
 
-For code junkies, you'll find the default options I use in [`src/apex-layouts.ts`](https://github.com/RomRider/apexcharts-card/blob/master/src/apex-layouts.ts)
+For code junkies, you'll find the default options I use in [`src/layouts/apex-layouts.ts`](https://github.com/RomRider/apexcharts-card/blob/master/src/layouts/apex-layouts.ts)
